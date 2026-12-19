@@ -9,7 +9,7 @@ he_note: true
 ---
 
 <div class="he-note"><p>동형암호를 쓰면 서버가 원래 숫자를 읽지 않고도 계산할 수 있어요. 계산이 끝나도 서버에는 암호문만 남아요. 답은 비밀키를 가진 쪽에서 확인합니다.</p>
-<p>제가 동형암호를 공부한 계기는 EBS <a href="https://www.youtube.com/watch?v=-aEyqfyDGOQ">〈취미는 과학〉 암호 편</a>이었어요. 방송에 나온 천정희 교수의 CKKS 논문을 찾아보다가 제목에서 한 단어가 눈에 걸렸습니다.</p>
+<p>제가 동형암호를 공부한 계기는 EBS <a href="https://www.youtube.com/watch?v=8wuBCBbOeGQ">〈취미는 과학〉 암호 편</a>이었어요. 방송에 나온 천정희 교수의 CKKS 논문을 찾아보다가 제목에서 한 단어가 눈에 걸렸습니다.</p>
 <p><strong>Approximate. 근삿값이라는 뜻이에요.</strong></p>
 <p>암호를 풀었는데 끝자리가 조금 달라져도 괜찮을까요? 이유를 이해하려고 정수 덧셈부터 소수 곱셈까지 직접 적어 봤어요.</p>
 <h2 id="서버는-3과-5를-모르고-어떻게-더할까요">서버는 3과 5를 모르고 어떻게 더할까요?</h2>
@@ -111,7 +111,7 @@ Dec(sk, C) = 8</code></pre>
 <p>다음에 비슷한 구성을 만나면 데이터 흐름도에 두 곳을 표시해 보려고 해요. <strong>입력값이 마지막으로 보이는 곳, 그리고 계산 결과가 처음으로 보이는 곳.</strong> 그 두 지점 사이에서 어떤 계정이 평문을 읽을 수 있는지부터 확인하는 거예요.</p>
 <h2 id="방송과-참고-자료">방송과 참고 자료</h2>
 <ul>
-<li><a href="https://www.youtube.com/watch?v=-aEyqfyDGOQ">EBS 〈취미는 과학〉 108화 · 암호, 왜 이렇게 자주 털리나?</a> — 2026년 11월 6일 방송 발췌</li>
+<li><a href="https://www.youtube.com/watch?v=8wuBCBbOeGQ">EBS 〈취미는 과학〉 108화 · 암호, 왜 이렇게 자주 털리나?</a> — 2026년 11월 6일 방송</li>
 <li><a href="https://eprint.iacr.org/2016/421">CKKS 원 논문 · Homomorphic Encryption for Arithmetic of Approximate Numbers</a></li>
 <li><a href="https://github.com/microsoft/SEAL/blob/main/native/examples/5_ckks_basics.cpp">Microsoft SEAL · CKKS의 스케일과 리스케일링 예제</a></li>
 <li><a href="https://openfhe-development.readthedocs.io/en/latest/sphinx_rsts/intro/security.html">OpenFHE · 보안 가정과 기밀성</a></li>
