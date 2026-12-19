@@ -47,6 +47,12 @@ refactor: true
   {% endfor %}
 {% endif %}
 
+{% if site.posts.size == 0 %}
+  {% include nest.html %}
+  <p class="nest-empty">첫 글을 준비하고 있습니다.</p>
+{% elsif paginator.page == 1 %}
+  {% include nest.html %}
+{% endif %}
 <div id="post-list" class="flex-grow-1 px-xl-1">
   {% for post in posts %}
 
@@ -78,6 +84,7 @@ refactor: true
 
         <div class="col-md-{{ card_body_col }}">
           <div class="card-body d-flex flex-column">
+            <small class="nest-label">{{ post.categories | join: " / " | escape }}</small>
             <h1 class="card-title my-2 mt-md-0">{{ post.title }}</h1>
 
             <div class="card-text content mt-0 mb-3">

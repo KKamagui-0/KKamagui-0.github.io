@@ -1,0 +1,10 @@
+<section class="nest-banner" aria-label="블로그 소개">
+  <small>KKAMAGUI / NOTES</small>
+  <h1>까마귀 둥지</h1>
+  <p>{{ site.tagline | escape }}</p>
+</section>
+<div class="nest-sections">
+{% for tab in site.tabs %}
+  <a href="{{ tab.url | relative_url }}"><strong>{{ tab.section }}</strong><span>{{ site.categories[tab.section] | size }}편</span><p>{{ tab.summary }}</p></a>
+{% endfor %}
+</div>

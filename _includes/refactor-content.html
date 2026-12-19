@@ -87,6 +87,11 @@
       {% endcase %}
     {% endfor %}
 
+    {% unless _left contains 'alt=' %}
+      {% capture fallback_alt %} alt="{{ page.title | escape }} · 그림 {{ forloop.index0 }}"{% endcapture %}
+      {% assign _left = _left | append: fallback_alt %}
+    {% endunless %}
+
     <!-- take out classes -->
     {% if _class %}
       {% capture _old_class %}class="{{ _class }}"{% endcapture %}
