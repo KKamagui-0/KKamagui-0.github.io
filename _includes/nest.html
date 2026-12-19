@@ -1,10 +1,10 @@
 <section class="nest-banner" aria-label="블로그 소개">
-  <small>KKAMAGUI / SECURITY NOTES</small>
-  <h2>까마귀 둥지</h2>
-  <p>웹과 모바일 보안부터 AI까지, 다시 꺼내 볼 기술 기록을 모읍니다.</p>
-  <nav aria-label="바로가기">
-    <a href="{{ '/archives/' | relative_url }}">전체 글 {{ site.posts.size }}편</a>
-    <a href="{{ '/categories/security/' | relative_url }}">보안 {{ site.categories.Security.size }}편</a>
-    <a href="{{ '/projects/' | relative_url }}">프로젝트 ↗</a>
-  </nav>
+  <small>KKAMAGUI / NOTES</small>
+  <h1>까마귀 둥지</h1>
+  <p>{{ site.tagline | escape }}</p>
 </section>
+<div class="nest-sections">
+{% for tab in site.tabs %}
+  <a href="{{ tab.url | relative_url }}"><strong>{{ tab.section }}</strong><span>{{ site.categories[tab.section] | size }}편</span><p>{{ tab.summary }}</p></a>
+{% endfor %}
+</div>

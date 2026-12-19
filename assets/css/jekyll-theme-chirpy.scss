@@ -41,3 +41,14 @@ article[data-toc] .content h2 {border-inline-start:4px solid #74bdaf;padding-inl
 .nest-end {margin:3rem 0 1rem;text-align:right;font-size:.9rem}
 @media(max-width:575px){.nest-banner{padding:1.2rem}.nest-banner h2{font-size:1.65rem}.nest-banner nav a{padding:.35rem .55rem}}
 @media(max-height:800px){.nest-mark{display:none}}
+
+.nest-banner h1 {color:#fff;margin:.6rem 0;font-weight:800}
+.nest-sections {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.nest-sections a {padding:1.15rem;background:linear-gradient(135deg,#233b40,#18202c);color:#96e7d7;border:1px solid #394356;border-radius:16px}
+.nest-sections a:nth-child(2){background:linear-gradient(135deg,#372e4b,#1a1e29);color:#d3b3ff}
+.nest-sections a:nth-child(3){background:linear-gradient(135deg,#233756,#1a1e29);color:#a6cbff}
+.nest-sections strong{font-size:1.25rem}
+.nest-sections span{float:right}
+.nest-sections p{color:#d7deed;word-break:keep-all;margin:.7rem 0 0}
+.nest-empty {margin:2rem 0;padding:2rem 1rem;text-align:center;border:1px dashed #708096;border-radius:1rem}
+@media(max-width:680px){.nest-sections{grid-template-columns:1fr}}

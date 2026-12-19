@@ -1,0 +1,15 @@
+---
+layout: page
+title: 공부
+section: 공부
+summary: LLM과 보안 기술 학습 노트
+permalink: /study/
+icon: fas fa-book
+order: 3
+---
+<p>{{ page.summary }}</p>
+{% for entry in site.categories[page.section] %}
+  <p><time>{{ entry.date | date: "%Y.%m.%d" }}</time> · <a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></p>
+{% else %}
+  <p class="nest-empty">첫 글을 준비하고 있습니다.</p>
+{% endfor %}
