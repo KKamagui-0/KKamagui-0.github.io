@@ -12,7 +12,7 @@
 .dx-note .dx-check table :is(thead,tbody,tr,td,th){background:transparent;border:0;white-space:normal;color:#e1ebf7}
 .dx-note .dx-check table :is(td,th){text-align:left;padding:.8rem .55rem;border-top:1px solid #37485d;vertical-align:top}
 .dx-note .dx-check table thead th{font-size:.84rem;color:#b6c7da}
-.dx-check th:first-child{width:6rem}
+.dx-check th:first-child{width:23%;overflow-wrap:anywhere}
 .dx-note .dx-check tbody th{color:#9bd4ff}
 .dx-note .dx-check tbody tr+tr th{color:#90e7cd}
 .dx-refs{display:grid;gap:.65rem;border-top:1px solid #7489a455;margin-top:2.3rem;padding-top:1.3rem}
@@ -22,6 +22,20 @@
 .dx-note .dx-check table :is(tbody,tr,td,th){display:block;width:auto;padding:.2rem 0;border:none}
 .dx-note .dx-check table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 .dx-note .dx-check table tr{border-top:1px solid #37485d;padding:.65rem 0}
-.dx-check td:before{color:#b6c7da;font-size:.83rem;display:block;content:"확인할 권한"}
-.dx-check td+td:before{content:"거부한 뒤 확인할 결과"}
+.dx-check td:before{color:#b6c7da;font-size:.83rem;display:block;content:attr(data-label)}
+.dx-check td+td:before{content:attr(data-label)}
 }
+
+.dx-note h2{margin:2.5rem 0 1rem;font-size:1.4rem}
+.dx-note h3{margin:2rem 0 .75rem;color:#b8d5ef;font-size:1.13rem}
+.dx-note .dx-check table td{min-width:0}
+.dx-note .dx-check table th{text-align:left}
+.dx-check .zone{border:1px dashed #6883a2;padding:1rem;border-radius:13px}
+.zone>b{display:block;font-size:.9rem;margin-bottom:1rem;color:#c7d9ed}
+.dx-grid .outside.outside{background:#392b29;--ink:#ffbf94}
+.legend{font-size:.84rem;color:#b5c3d5;margin-top:1rem}
+.route{display:grid;gap:.25rem;background:#223550;border-radius:12px;text-align:center;padding:1rem}
+.route small{color:#ffcfaa}
+.fork{width:51%;height:18px;border:1px solid #8194ab;border-bottom:none;position:relative;margin:18px auto 0}
+.fork:before{content:"";border-left:1px solid #8194ab;height:18px;position:absolute;left:50%;bottom:100%}
+@media(max-width:640px){.dx-note .dx-check table th:first-child{width:auto}.fork{height:24px;margin:0 auto;width:1px;border:0;border-left:1px solid #8194ab}.fork:before{display:none}.dx-check .zone{padding:.65rem}.dx-note h2{font-size:1.25rem}}
