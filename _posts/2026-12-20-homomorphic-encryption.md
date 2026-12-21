@@ -118,3 +118,5 @@ Dec(sk, C) = 8</code></pre>
 <li><a href="https://www.microsoft.com/en-us/research/publication/pinocchio-nearly-practical-verifiable-computation/">Microsoft Research · 검증 가능한 계산</a></li>
 </ul>
 </div>
+
+<aside class="ai-notice" style="margin-top:2.5rem;padding-top:1.2rem;border-top:1px solid rgba(128,145,160,.35);font-size:.93rem;line-height:1.8"><strong>이 블로그의 AI 활용 안내</strong><br>글의 초안 작성과 문장 편집, 도표 제작에 ChatGPT를 활용해요. 글쓴이가 내용을 검토하고 공개할 버전을 결정해요.</aside>
