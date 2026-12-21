@@ -43,9 +43,9 @@ php_note: true
 <li><strong>피해 범위 확인</strong> 요청 시각과 DB 작업 기록을 대조해요. 어떤 계정이 어느 데이터를 읽거나 바꿨는지 구분해요. 기록이 부족한 구간은 확인 불가로 남겨요.</li>
 <li><strong>복구와 재발 방지</strong> 패치 후 변경된 데이터는 신뢰할 수 있는 백업과 비교해 복구해요. 노출된 인증정보는 교체하고, 서비스 재개 후 같은 이상 징후가 반복되는지 확인해요.</li></ol>
 <p>패치를 적용해도 과거에 누가 어떤 정보를 읽었는지는 알 수 없어요. 그래서 조치 기록에는 <strong>패치 적용 여부와 피해 조사 결과</strong>를 따로 남겨요.</p>
-<footer><b>참고 자료</b>
+<section class="php-references" aria-label="참고 자료"><b>참고 자료</b>
 <a href="https://github.com/php/php-src/security/advisories/GHSA-2pc2-jj6q-5rph">PHP 개발팀 · mysqlnd 취약점과 영향 범위</a>
 <a href="https://www.krcert.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=73334">KISA · PHP 제품 보안 업데이트 권고</a>
 <a href="https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-185/">싱가포르 사이버보안청 · 악용 보고</a>
 <a href="https://security-tracker.debian.org/tracker/CVE-2026-151070">Debian · 패키지별 수정 현황</a><a href="https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html">OWASP · SQL 인젝션 예방</a>
-<a href="https://csrc.nist.gov/pubs/sp/800/61/r3/final">NIST SP 800-61 Rev. 3 · 침해사고 대응</a></footer></div><aside class="ai-notice" style="margin-top:2.5rem;padding-top:1.2rem;border-top:1px solid rgba(128,145,160,.35);font-size:.93rem;line-height:1.8"><strong>이 블로그의 AI 활용 안내</strong><br>글의 초안 작성과 문장 편집, 도표 제작에 ChatGPT를 활용해요. 글쓴이가 내용을 검토하고 공개할 버전을 결정해요.</aside>
+<a href="https://csrc.nist.gov/pubs/sp/800/61/r3/final">NIST SP 800-61 Rev. 3 · 침해사고 대응</a></section></div><aside class="ai-notice" style="margin-top:2.5rem;padding-top:1.2rem;border-top:1px solid rgba(128,145,160,.35);font-size:.93rem;line-height:1.8"><strong>이 블로그의 AI 활용 안내</strong><br>글의 초안 작성과 문장 편집, 도표 제작에 ChatGPT를 활용해요. 글쓴이가 내용을 검토하고 공개할 버전을 결정해요.</aside>
