@@ -1,0 +1,20 @@
+.phpnote{margin-top:2rem}.phpnote code{font: .91em monospace;color:#c1dcff;background:#212c40;border-radius:5px;padding:.12em .3em}.phpnote figure,.phpnote table{margin:1.7rem 0;border-radius:16px;background:#151e2c;border:1px solid #314055;overflow:hidden}.phpnote figure{padding:1.2rem;font-size:.94em}.phgrid,.phrow,.phwire{display:flex;gap:12px;text-align:center}.phgrid section{flex:1;--tone:#ffc896;--shade:#382c29}.phgrid section+section{--tone:#91ead5;--shade:#153936}.phgrid b,.phgrid i,.phwire span{color:var(--tone)}.phgrid i{display:block;font:1.3rem/1.6 system-ui}.phbox{background:#202d40;padding:10px;border-radius:10px}.phbox:first-of-type{margin-top:14px}.phbox small{display:block;color:#b3c4dd}.phwire span,.phrow span{background:var(--shade);border-radius:8px;padding:8px;flex:auto}.phpnote figcaption{font-size:.88em;margin-top:18px;color:#b8c7db;line-height:1.6}.phbytes>div+div{margin-top:18px}.phrow{margin-top:7px;gap:6px}.phrow span{background:#273954;color:#c4dbff}.phrow span+span{background:#173e3c;color:#99ecda}.phbytes>div+div span+span{background:#432f2c;color:#ffcca2}.phpnote table{border-spacing:0;font-variant-numeric:tabular-nums}.phpnote thead{background:#283750}.phpnote :is(th,td){text-align:center}.phpnote footer{display:grid;gap:6px;margin-top:3rem;font-size:.9em;border-top:1px solid #334055;padding-top:1.3rem}
+@media(max-width:920px){.phgrid{flex-direction:column;gap:24px}.phpnote figure{padding:12px;font-size:.88rem}.phpnote :is(td,th){padding:12px 3px;font-size:.82rem}.phrow span{padding:8px 3px;font-size:.8rem}}
+.phpnote aside{margin:1.5rem 0;padding:1.15rem 1.35rem;background:#192532;border-left:3px solid #82d9c7;border-radius:0 12px 12px 0}
+.phpnote aside b{color:#9ae4d5}.phpnote aside ul{margin:.65rem 0 0;padding-left:1.25rem}.phpnote aside li{margin:.28rem 0}.phpnote aside li::marker{color:#82d9c7}
+.phrow{display:grid;grid-template-columns:2fr 3fr}.phbytes>div+div .phrow{grid-template-columns:7fr 3fr}.phrow span{display:grid;place-items:center}.phpnote code{overflow-wrap:anywhere}
+.phpnote .response{padding-left:1.35rem}.phpnote .response li{margin:1rem 0;padding-left:.4rem}.phpnote .response strong{display:block}.phpnote .response li::marker{color:#91ead5}.phpnote footer{overflow-wrap:anywhere}
+
+.phpnote :is(aside,figure,table){color:#e4e8f2;line-height:1.75}
+.phpnote :is(aside,table) strong{color:#91ead5}
+.phpnote .response strong,.phpnote .response li::marker{color:var(--link-color,inherit)}
+.phpnote table{width:100%;border-collapse:separate}
+.phpnote table thead tr{background:#283750}
+.phpnote table tbody tr{background:#151e2c}
+.phpnote table tbody tr:nth-child(even){background:#1d293a}
+.phpnote table :is(th,td){color:#e4e8f2;padding:.75em .35em;border:0;text-align:center;background:transparent}
+.phpnote footer a{width:fit-content}
+.phpnote .phgrid section{min-width:0}
+.phpnote figcaption{font-style:normal}
+.phpnote .phbox small{font-size:.88rem}
+@media(max-width:520px){.phpnote table :is(th,td){padding:.8em .15em;font-size:.8rem}.phpnote aside{padding:1rem}}
